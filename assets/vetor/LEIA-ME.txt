@@ -1,0 +1,1 @@
+Coloque aqui os arquivos .json gerados pelo editor (Exportar > Pacote para o site). O nome do arquivo deve ser igual ao id da radiografia em assets/radiografias/catalogo.json.

@@ -103,3 +103,26 @@ Chaves de armazenamento (radiendo.*) foram mantidas: registros e progresso conti
 Links antigos (…/#pesquisador, #etapa1…) abertos na raiz são redirecionados para plataforma.html.
 COMO PUBLICAR: envie index.html, plataforma.html, admin.html, LEIA-ME.txt e as pastas css e js ao GitHub.
 Para voltar ao visual antigo: restaure o index.html antigo (= plataforma.html sem a linha do tema).
+
+--- v6 · RADIOGRAFIAS INTERATIVAS E EDITOR DE VETORIZAÇÃO ---
+NOVOS ARQUIVOS (envie ao GitHub; nada do que existia foi removido)
+  radiografias.html          página do ESTUDANTE (somente leitura): ver sem/com identificações, ligar/desligar
+                             camadas, clicar na estrutura para ver nome e explicação, modo "Identificar"
+  editor.html                editor da PROFESSORA/PESQUISADORA (endereço: seu-site/editor.html; não aparece em menus)
+  js/vetor-core.js, js/editor.js, js/vetor-viewer.js, css/editor.css
+  assets/radiografias/       as 3 radiografias + catalogo.json (lista que alimenta as duas páginas)
+  assets/vetor/              onde ficam os .json publicados (um por radiografia)
+  plataforma.html            ganhou o item de menu "Radiografias interativas"
+
+FLUXO DE TRABALHO
+ 1. Abra editor.html pelo ENDEREÇO DO SITE (não por duplo clique no arquivo) > Abrir > escolha a radiografia.
+ 2. Escolha a camada, digite/escolha o nome da estrutura e desenhe (ferramentas à esquerda). Selecione um desenho
+    para escrever a explicação didática, mudar cor, espessura, transparência, duplicar ou excluir.
+ 3. Salvar = guarda um rascunho NESTE navegador. Exportar = SVG, PNG ou projeto editável (JSON).
+ 4. Para publicar: Exportar > "Pacote para o site" > baixe o .json > no GitHub, pasta assets/vetor > Add file > Upload files.
+    O nome do arquivo deve ser igual ao id da radiografia no catalogo.json (ex.: reabsorcao-interna.json).
+ 5. Em alguns minutos, o estudante vê as marcações em radiografias.html. O estudante não consegue alterar nada.
+PARA ADICIONAR OUTRA RADIOGRAFIA: envie o .jpg para assets/radiografias e acrescente um bloco no catalogo.json.
+ATENÇÃO: o editor não grava no GitHub sozinho (site estático, sem servidor). "Modo professor" = quem conhece o endereço
+editor.html pode abri-lo, mas nada que fizer lá chega ao estudante sem o upload do .json. Use só radiografias desidentificadas;
+as imagens são processadas no navegador e nunca enviadas a servidores. Não há reconhecimento automático por IA.

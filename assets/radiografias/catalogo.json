@@ -1,0 +1,26 @@
+{
+ "versao": 1,
+ "radiografias": [
+  {
+   "id": "abscesso-periapical-cronico",
+   "arquivo": "assets/radiografias/abscesso-periapical-cronico.jpg",
+   "titulo": "Abscesso periapical crônico",
+   "etapa": 2,
+   "descricao": "Radiografia periapical · alteração periapical"
+  },
+  {
+   "id": "reabsorcao-interna",
+   "arquivo": "assets/radiografias/reabsorcao-interna.jpg",
+   "titulo": "Reabsorção radicular interna",
+   "etapa": 2,
+   "descricao": "Radiografia periapical · reabsorção"
+  },
+  {
+   "id": "calcificacao-conduto",
+   "arquivo": "assets/radiografias/calcificacao-conduto.jpg",
+   "titulo": "Calcificação do conduto radicular",
+   "etapa": 2,
+   "descricao": "Radiografia periapical · calcificação"
+  }
+ ]
+}

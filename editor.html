@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080d0f">
+<title>ImagiEndo | Editor de vetorização</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+<header class="ed-top">
+  <div class="ed-brand"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M12 8C6 11 8 22 11 29c2 5 4 12 8 11 4-1 3-12 6-12s2 11 6 12c4 1 6-6 8-11 3-7 5-18-1-21-5-3-9 1-13 1S17 5 12 8Z" stroke="#b7ff00" stroke-width="2.8" stroke-linejoin="round"/></svg><div><strong>ImagiEndo</strong><small>Editor de vetorização</small></div></div>
+  <input id="titulo" class="ed-title" placeholder="Título da radiografia / atividade" aria-label="Título">
+  <div class="ed-actions">
+    <button class="b" id="bAbrir" title="Abrir radiografia ou projeto">Abrir</button>
+    <button class="b" id="bSalvar" title="Salvar neste navegador (Ctrl+S)">Salvar</button>
+    <button class="b" id="bUndo" title="Desfazer (Ctrl+Z)">↶</button>
+    <button class="b" id="bRedo" title="Refazer (Ctrl+Y)">↷</button>
+    <button class="b pri" id="bExp">Exportar ▾</button>
+  </div>
+</header>
+<div class="ed-body">
+  <nav class="ed-tools" id="tools" aria-label="Ferramentas"></nav>
+  <main class="ed-stage" id="palco">
+    <svg id="stage" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Área de edição da radiografia"></svg>
+    <div class="ed-empty" id="vazio"><div><h2>Abra uma radiografia</h2><p>Escolha uma das radiografias do site ou importe um arquivo do computador. A imagem original nunca é alterada: os desenhos ficam em uma camada vetorial separada.</p><button class="b pri" id="bAbrir2">Abrir radiografia</button></div></div>
+    <div class="ed-zoom"><button class="b" id="zMais" title="Ampliar">+</button><button class="b" id="zMenos" title="Reduzir">−</button><button class="b" id="zAjusta" title="Ajustar à tela">⤢</button><button class="b" id="z100" title="Tamanho real">1:1</button><span id="zInfo"></span></div>
+    <div class="ed-hint" id="dica"></div>
+  </main>
+  <aside class="ed-side" id="lateral">
+    <section class="box">
+      <h3>Desenhar</h3>
+      <label>Camada ativa</label><select id="camAtiva"></select>
+      <label>Nome da estrutura</label><input id="nomeNovo" list="presets" placeholder="Escolha ou digite" autocomplete="off"><datalist id="presets"></datalist>
+      <label>Cor</label><input type="color" id="corNova">
+    </section>
+    <section class="box">
+      <h3>Visualização</h3>
+      <label>Brilho</label><input type="range" id="fBril" min="50" max="200" value="100">
+      <label>Contraste</label><input type="range" id="fCont" min="50" max="250" value="100">
+      <label><input type="checkbox" id="fInv"> Inverter tons</label>
+      <label><input type="checkbox" id="vRot" checked> Mostrar nomes sobre os desenhos</label>
+      <button class="b sm" id="fRes" style="margin-top:6px">Restaurar</button>
+      <p class="small muted" style="margin:6px 0 0">Ajustes só de exibição: a radiografia original não é alterada.</p>
+    </section>
+    <section class="box grow">
+      <div class="row-h"><h3>Camadas e estruturas</h3><button class="b sm" id="bNovaCam">+ camada</button></div>
+      <div id="camadas"></div>
+    </section>
+    <section class="box" id="props"></section>
+  </aside>
+</div>
+<div class="menu" id="menuExp" hidden>
+  <button data-x="svg-img">SVG com a radiografia incorporada</button>
+  <button data-x="svg">SVG somente com os vetores</button>
+  <button data-x="png">PNG (radiografia + desenhos)</button>
+  <button data-x="json">Projeto editável (JSON)</button>
+  <button data-x="site">Pacote para o site (JSON leve)</button>
+</div>
+<div class="modal" id="modal" hidden><div class="dlg" id="dlg"></div></div>
+<input type="file" id="fArq" accept="image/*,.json,application/json" hidden>
+<script src="js/vetor-core.js"></script>
+<script src="js/editor.js"></script>
+</body>
+</html>
