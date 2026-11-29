@@ -9,6 +9,13 @@
    "descricao": "Periapical normal · 14 estruturas identificadas"
   },
   {
+   "id": "posterior-superior",
+   "arquivo": "assets/radiografias/posterior-superior.jpg",
+   "titulo": "Região posterior superior (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 5 estruturas identificadas"
+  },
+  {
    "id": "abscesso-periapical-cronico",
    "arquivo": "assets/radiografias/abscesso-periapical-cronico.jpg",
    "titulo": "Abscesso periapical crônico",

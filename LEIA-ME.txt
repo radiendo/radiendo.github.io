@@ -115,3 +115,7 @@ EDITOR (uso interno, sem menu): seu-site/editor.html - abre as radiografias, per
 SVG, PNG ou JSON (Exportar > Pacote para o site). Funciona só pelo endereço publicado (não por duplo clique). O editor não grava
 no GitHub: o arquivo exportado deve ser enviado por você (ou me enviado para eu incluir na etapa).
 Contagem da Etapa 1: ver config.js (limiteConclusao) - mínimo de regiões para liberar a Etapa 2.
+
+--- v6.3 ---
+Etapa 1 > "Pré-molares e molares superiores": radiografia real (região posterior da maxila) com 5 estruturas e a referência sem marcação.
+A faixa com data/hora e numeração do dente foi cortada da imagem (apenas a radiografia é publicada).

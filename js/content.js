@@ -38,7 +38,7 @@
 
     /* ---- LABORATÓRIO: imagens com regiões clicáveis ---- */
     lab: [
-      { id: "normal", stage: 1, title: "Dente e tecidos de suporte", real: true, status: "demo", compare: true,
+      { id: "normal", stage: 1, title: "Dente e tecidos de suporte", real: true, status: "demo", compare: true, geo: "anterior-superior-normal",
         src: "assets/radiografias/anterior-superior-normal.jpg", viewBox: "0 0 1117 1408",
         caption: "Radiografia periapical da região anterior da maxila · desidentificada",
         regions: [
@@ -67,22 +67,15 @@
           { id: "forame", label: "Forame incisivo", path: null, text: "Área radiolúcida arredondada ou oval entre os incisivos centrais, apical às raízes. Pode ser confundido com lesão periapical; mudar a angulação do feixe desloca sua posição em relação aos ápices, o que não ocorre com uma lesão verdadeira." }
         ] },
 
-      { id: "post_sup", stage: 1, title: "Pré-molares e molares superiores", real: false, status: "demo",
-        src: null, viewBox: "0 0 520 390",
-        caption: "Periapical de pré-molares e molares superiores (imagem em preparação)",
+      { id: "post_sup", stage: 1, title: "Pré-molares e molares superiores", real: true, status: "demo", compare: true, geo: "posterior-superior",
+        src: "assets/radiografias/posterior-superior.jpg", viewBox: "0 0 666 510",
+        caption: "Radiografia periapical da região posterior da maxila · desidentificada",
         regions: [
-          { id: "ldp", label: "Lâmina dura e ligamento periodontal", path: null,
-            text: "Acompanhe a lâmina dura e a linha radiolúcida do ligamento ao redor de cada raiz, comparando com os dentes vizinhos." },
-          { id: "seio", label: "Seio maxilar (assoalho e recessos)", path: null,
-            text: "Cavidade radiolúcida acima dos ápices, limitada por uma linha radiopaca fina (assoalho). Os recessos se estendem entre as raízes e os ápices podem parecer dentro do seio, sem que haja alteração." },
-          { id: "proc_zig", label: "Processo zigomático da maxila", path: null,
-            text: "Radiopacidade em forma de ‘U’ invertido ou ‘J’ acima dos molares, resultante do pilar zigomático." },
-          { id: "zig", label: "Sombra do osso zigomático", path: null,
-            text: "Radiopacidade difusa e homogênea que se sobrepõe à região dos molares e do seio, em geral mais evidente na região do primeiro molar." },
-          { id: "tuber", label: "Túber da maxila", path: null,
-            text: "Região posterior do rebordo, de trabeculado mais frouxo e aspecto arredondado, distal ao último molar." },
-          { id: "coronoide", label: "Processo coronoide da mandíbula", path: null,
-            text: "Radiopacidade triangular sobreposta à região do túber, mais visível com a boca bem aberta ou em incidências de molares superiores." }
+          { id: "ldp", label: "Lâmina dura e ligamento periodontal", path: null, text: "Acompanhe a lâmina dura e a linha radiolúcida do ligamento ao redor de cada raiz, comparando com os dentes vizinhos." },
+          { id: "seio", label: "Seio maxilar (assoalho e recessos)", path: null, text: "Cavidade radiolúcida acima dos ápices, limitada por uma linha radiopaca fina (assoalho). Os recessos se estendem entre as raízes e os ápices podem parecer dentro do seio, sem que haja alteração." },
+          { id: "zig", label: "Sombra do osso zigomático", path: null, text: "Radiopacidade difusa e homogênea que se sobrepõe à região dos molares e do seio, em geral mais evidente na região do primeiro molar." },
+          { id: "tuber", label: "Túber da maxila", path: null, text: "Região posterior do rebordo, de trabeculado mais frouxo e aspecto arredondado, distal ao último molar." },
+          { id: "coronoide", label: "Processo coronoide da mandíbula", path: null, text: "Radiopacidade triangular sobreposta à região do túber, mais visível com a boca bem aberta ou em incidências de molares superiores." }
         ] },
 
       { id: "ant_inf", stage: 1, title: "Região anterior inferior", real: false, status: "demo",
@@ -255,7 +248,7 @@
     const C = window.RADIENDO_CONTENT, GR = window.RADIENDO_GEO_REAL || {};
     const norm = C.lab.find(l => l.id === "normal");
     C.lab.forEach(it => {
-      const g = GR[it.id === "normal" ? "anterior-superior-normal" : it.id];
+      const g = GR[it.geo || it.id];
       if (!g) return;
       it.regions.forEach(r => {
         const s = g.regioes[r.id]; if (s) { r.path = s.d; r.linha = s.linha; r.area = s.area; }
