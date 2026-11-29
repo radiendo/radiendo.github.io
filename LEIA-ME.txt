@@ -104,36 +104,14 @@ Links antigos (…/#pesquisador, #etapa1…) abertos na raiz são redirecionados
 COMO PUBLICAR: envie index.html, plataforma.html, admin.html, LEIA-ME.txt e as pastas css e js ao GitHub.
 Para voltar ao visual antigo: restaure o index.html antigo (= plataforma.html sem a linha do tema).
 
---- v6 · RADIOGRAFIAS INTERATIVAS E EDITOR DE VETORIZAÇÃO ---
-NOVOS ARQUIVOS (envie ao GitHub; nada do que existia foi removido)
-  radiografias.html          página do ESTUDANTE (somente leitura): ver sem/com identificações, ligar/desligar
-                             camadas, clicar na estrutura para ver nome e explicação, modo "Identificar"
-  editor.html                editor da PROFESSORA/PESQUISADORA (endereço: seu-site/editor.html; não aparece em menus)
-  js/vetor-core.js, js/editor.js, js/vetor-viewer.js, css/editor.css
-  assets/radiografias/       as 3 radiografias + catalogo.json (lista que alimenta as duas páginas)
-  assets/vetor/              onde ficam os .json publicados (um por radiografia)
-  plataforma.html            ganhou o item de menu "Radiografias interativas"
-
-FLUXO DE TRABALHO
- 1. Abra editor.html pelo ENDEREÇO DO SITE (não por duplo clique no arquivo) > Abrir > escolha a radiografia.
- 2. Escolha a camada, digite/escolha o nome da estrutura e desenhe (ferramentas à esquerda). Selecione um desenho
-    para escrever a explicação didática, mudar cor, espessura, transparência, duplicar ou excluir.
- 3. Salvar = guarda um rascunho NESTE navegador. Exportar = SVG, PNG ou projeto editável (JSON).
- 4. Para publicar: Exportar > "Pacote para o site" > baixe o .json > no GitHub, pasta assets/vetor > Add file > Upload files.
-    O nome do arquivo deve ser igual ao id da radiografia no catalogo.json (ex.: reabsorcao-interna.json).
- 5. Em alguns minutos, o estudante vê as marcações em radiografias.html. O estudante não consegue alterar nada.
-PARA ADICIONAR OUTRA RADIOGRAFIA: envie o .jpg para assets/radiografias e acrescente um bloco no catalogo.json.
-ATENÇÃO: o editor não grava no GitHub sozinho (site estático, sem servidor). "Modo professor" = quem conhece o endereço
-editor.html pode abri-lo, mas nada que fizer lá chega ao estudante sem o upload do .json. Use só radiografias desidentificadas;
-as imagens são processadas no navegador e nunca enviadas a servidores. Não há reconhecimento automático por IA.
-
---- v6.1 · ETAPA 1 COM RADIOGRAFIA REAL (anterior superior, normalidade) ---
-- Etapa 1 > "Região anterior superior": radiografia real com 14 estruturas clicáveis (contornos vetorizados a partir
-  das suas marcações), ao lado de uma radiografia de REFERÊNCIA sem marcação. Caixa opcional: mostrar todos os contornos.
-- Arquivos: assets/radiografias/anterior-superior-normal.jpg, js/geometria-real.js (contornos), js/content.js (regiões e textos),
-  js/app.js e css/imagiendo-theme.css (exibição), plataforma.html.
-- Também aparece em radiografias.html (explorar / identificar) e pode ser aberta no editor.html para ajustar os contornos
-  (assets/vetor/anterior-superior-normal.json). Se ajustar no editor, a página de radiografias usa o novo JSON; a Etapa 1 usa
-  js/geometria-real.js (me envie o JSON ajustado e eu atualizo).
-- Os textos das estruturas são a proposta inicial (revisar com especialistas).
-- Contagem da Etapa 1 passou a 40 regiões (mínimo 28 para liberar a Etapa 2). Ajustável em config.js (limiteConclusao).
+--- v6.2 · RADIOGRAFIA REAL NA ETAPA 1 + EDITOR ---
+ETAPA 1 > "Dente e tecidos de suporte": no lugar da ilustração esquemática agora há a radiografia periapical real, com 14 estruturas
+clicáveis (contornos vetorizados a partir das suas marcações) e, ao lado, a MESMA radiografia sem marcação como referência.
+Caixa opcional: mostrar o contorno de todas as áreas clicáveis. Para a próxima etapa/região, envie as pastas de imagens.
+  assets/radiografias/    radiografias (JPG) + catalogo.json
+  js/geometria-real.js    contornos vetorizados (coordenadas da imagem)
+  js/content.js           regiões e textos (proposta inicial; revisar com especialistas)
+EDITOR (uso interno, sem menu): seu-site/editor.html - abre as radiografias, permite desenhar/ajustar contornos e exportar
+SVG, PNG ou JSON (Exportar > Pacote para o site). Funciona só pelo endereço publicado (não por duplo clique). O editor não grava
+no GitHub: o arquivo exportado deve ser enviado por você (ou me enviado para eu incluir na etapa).
+Contagem da Etapa 1: ver config.js (limiteConclusao) - mínimo de regiões para liberar a Etapa 2.
