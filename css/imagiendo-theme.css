@@ -197,3 +197,9 @@ svg.ov.real.all .linevis{stroke:rgba(183,255,0,.8)}
 @media(max-width:700px){.cmp{grid-template-columns:1fr}}
 
 .caso-foto{margin:10px 0;max-width:460px}.caso-foto img{width:100%;border-radius:12px;border:1px solid var(--struct);display:block;background:#000}.caso-foto figcaption{font-size:12px;color:var(--muted,#8fa09a);margin-top:4px}
+
+/* lâmina dura = linha preta quando aparece junto com o ligamento periodontal */
+svg.ov.real .ldblack,svg.ov.real .ldhalo{fill:none;pointer-events:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;opacity:0}
+svg.ov.real .ldblack{stroke:#000;stroke-width:2.2px}
+svg.ov.real .ldhalo{stroke:rgba(255,255,255,.55);stroke-width:4.2px}
+svg.ov.real .ldblack.selected,svg.ov.real .ldhalo.selected,svg.ov.real.all .ldblack,svg.ov.real.all .ldhalo{opacity:1}

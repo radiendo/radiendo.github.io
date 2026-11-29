@@ -136,7 +136,7 @@
         regions: [
           { id: "rest", label: "Material restaurador (radiopaco)", path: G.REST,
             text: "Os materiais restauradores aparecem mais radiopacos que os tecidos dentais (a intensidade varia com o material). Restaurações extensas ou profundas, e cáries sob restaurações, podem estar associadas a comprometimento pulpar: avalie a adaptação e a proximidade com a polpa." },
-          { id: "chamber", label: "Câmara pulpar", path: G.CH,
+          { id: "chamber", label: "Câmara pulpar e canais", path: G.CH,
             text: "Verifique a relação entre o limite profundo da restauração e a câmara pulpar." }
         ] },
 
@@ -251,7 +251,7 @@
       const g = GR[it.geo || it.id];
       if (!g) return;
       it.regions.forEach(r => {
-        const s = g.regioes[r.id]; if (s) { r.path = s.d; r.linha = s.linha; r.area = s.area; }
+        const s = g.regioes[r.id]; if (s) { r.path = s.d; r.linha = s.linha; r.area = s.area; if (s.ldsub) r.ldsub = s.ldsub; }
         if (!r.text && r.from) { const o = norm.regions.find(x => x.id === r.from); if (o) r.text = o.text; }
       });
     });

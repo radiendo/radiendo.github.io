@@ -118,6 +118,7 @@
       p.addEventListener("click", () => pick(n, r.id));
       p.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(n, r.id); } });
       svg.append(p);
+      if (r.ldsub) r.path.split("M").slice(1).forEach((sd, i) => { if (r.ldsub.includes(i)) { const dd = "M" + sd; const hl = mkp(dd, "ldhalo" + (sel ? " selected" : "")), bk = mkp(dd, "ldblack" + (sel ? " selected" : "")); svg.append(hl, bk); } });
     });
     if (it.src) stage.append(svg);
     /* referência sem marcação, para comparação lado a lado */

@@ -8,7 +8,7 @@
      supabaseKey: "SUA-CHAVE-ANON-PUBLICA"   (nunca a service_role!)
    ============================================================ */
 window.RADIENDO_CONFIG = {
-  versao: "4.0-dev",
+  versao: "6.9 · 29/11 19h",
   // true: as etapas liberam em sequência (1 -> 2 -> 3). false: tudo aberto.
   trilhaLinear: true,
   // Fração das regiões que o aluno precisa explorar para liberar a próxima etapa (0 a 1).
