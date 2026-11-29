@@ -119,3 +119,6 @@ Contagem da Etapa 1: ver config.js (limiteConclusao) - mínimo de regiões para 
 --- v6.3 ---
 Etapa 1 > "Pré-molares e molares superiores": radiografia real (região posterior da maxila) com 5 estruturas e a referência sem marcação.
 A faixa com data/hora e numeração do dente foi cortada da imagem (apenas a radiografia é publicada).
+
+--- v6.4 ---
+Etapa 1 > "Região anterior inferior": radiografia real (3 estruturas) com referência sem marcação. Faixa com data/hora cortada da imagem.

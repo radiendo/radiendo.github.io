@@ -16,6 +16,13 @@
    "descricao": "Periapical normal · 5 estruturas identificadas"
   },
   {
+   "id": "anterior-inferior",
+   "arquivo": "assets/radiografias/anterior-inferior.jpg",
+   "titulo": "Região anterior inferior (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 3 estruturas identificadas"
+  },
+  {
    "id": "abscesso-periapical-cronico",
    "arquivo": "assets/radiografias/abscesso-periapical-cronico.jpg",
    "titulo": "Abscesso periapical crônico",

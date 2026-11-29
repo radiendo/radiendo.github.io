@@ -78,9 +78,9 @@
           { id: "coronoide", label: "Processo coronoide da mandíbula", path: null, text: "Radiopacidade triangular sobreposta à região do túber, mais visível com a boca bem aberta ou em incidências de molares superiores." }
         ] },
 
-      { id: "ant_inf", stage: 1, title: "Região anterior inferior", real: false, status: "demo",
-        src: null, viewBox: "0 0 520 390",
-        caption: "Periapical de incisivos e caninos inferiores (imagem em preparação)",
+      { id: "ant_inf", stage: 1, title: "Região anterior inferior", real: true, status: "demo", compare: true, geo: "anterior-inferior",
+        src: "assets/radiografias/anterior-inferior.jpg", viewBox: "0 0 1023 1100",
+        caption: "Radiografia periapical da região anterior da mandíbula · desidentificada",
         regions: [
           { id: "ldp", label: "Lâmina dura, ligamento periodontal e crista óssea", path: null,
             text: "Linha radiopaca da lâmina dura, linha radiolúcida do ligamento e a crista óssea, de contorno mais fino nesta região por serem as raízes mais estreitas." },
