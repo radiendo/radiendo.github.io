@@ -137,3 +137,6 @@ Reabsorção interna, Reabsorção externa, Radiolucência periapical difusa, Fr
 Interpretações: calcificação e linhas da lâmina dura (lesão circunscrita) = linhas; "câmara pulpar e canais" = contorno verde único.
 Textos de data/hora/numeração dos dentes foram cortados das imagens. Não envie ao GitHub os PNGs marcados nem os .tif.
 Substituídos: abscesso-periapical-cronico.jpg, reabsorcao-interna.jpg, calcificacao-conduto.jpg (versões antigas).
+
+=== v6.8 · Etapa 3 (casos clínicos) com radiografias reais ===
+Todos os 9 diagnósticos têm radiografia (campo foto em js/diagnostico.js): aparece no caso de prática e no resultado do passo a passo.

@@ -195,3 +195,5 @@ svg.ov.real .linevis{fill:none;stroke:transparent;stroke-width:3px;vector-effect
 svg.ov.real .linevis.selected{stroke:#b7ff00;stroke-width:3.5px}
 svg.ov.real.all .linevis{stroke:rgba(183,255,0,.8)}
 @media(max-width:700px){.cmp{grid-template-columns:1fr}}
+
+.caso-foto{margin:10px 0;max-width:460px}.caso-foto img{width:100%;border-radius:12px;border:1px solid var(--struct);display:block;background:#000}.caso-foto figcaption{font-size:12px;color:var(--muted,#8fa09a);margin-top:4px}
