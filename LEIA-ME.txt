@@ -126,3 +126,14 @@ PARA ADICIONAR OUTRA RADIOGRAFIA: envie o .jpg para assets/radiografias e acresc
 ATENÇÃO: o editor não grava no GitHub sozinho (site estático, sem servidor). "Modo professor" = quem conhece o endereço
 editor.html pode abri-lo, mas nada que fizer lá chega ao estudante sem o upload do .json. Use só radiografias desidentificadas;
 as imagens são processadas no navegador e nunca enviadas a servidores. Não há reconhecimento automático por IA.
+
+--- v6.1 · ETAPA 1 COM RADIOGRAFIA REAL (anterior superior, normalidade) ---
+- Etapa 1 > "Região anterior superior": radiografia real com 14 estruturas clicáveis (contornos vetorizados a partir
+  das suas marcações), ao lado de uma radiografia de REFERÊNCIA sem marcação. Caixa opcional: mostrar todos os contornos.
+- Arquivos: assets/radiografias/anterior-superior-normal.jpg, js/geometria-real.js (contornos), js/content.js (regiões e textos),
+  js/app.js e css/imagiendo-theme.css (exibição), plataforma.html.
+- Também aparece em radiografias.html (explorar / identificar) e pode ser aberta no editor.html para ajustar os contornos
+  (assets/vetor/anterior-superior-normal.json). Se ajustar no editor, a página de radiografias usa o novo JSON; a Etapa 1 usa
+  js/geometria-real.js (me envie o JSON ajustado e eu atualizo).
+- Os textos das estruturas são a proposta inicial (revisar com especialistas).
+- Contagem da Etapa 1 passou a 40 regiões (mínimo 28 para liberar a Etapa 2). Ajustável em config.js (limiteConclusao).

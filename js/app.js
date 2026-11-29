@@ -107,16 +107,21 @@
     if (it.src) stage.append(h("img", { src: it.src, alt: it.title, draggable: "false" }));
     else stage.append(h("div", { class: "ph" }, h("strong", {}, "Imagem em preparação"), h("span", {}, "Use a lista de estruturas ao lado para estudar esta região.")));
     const svg = document.createElementNS(NS, "svg");
-    svg.setAttribute("viewBox", it.viewBox); svg.setAttribute("class", "ov"); svg.setAttribute("aria-label", "Regiões clicáveis");
-    it.regions.filter(r => r.path).forEach(r => {
-      const p = document.createElementNS(NS, "path");
-      p.setAttribute("d", r.path); p.setAttribute("class", "hotspot" + (st.region === r.id ? " selected" : ""));
+    svg.setAttribute("viewBox", it.viewBox); svg.setAttribute("class", "ov" + (it.compare ? " real" + (st.all ? " all" : "") : "")); svg.setAttribute("aria-label", "Regiões clicáveis");
+    const mkp = (d, cls) => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); p.setAttribute("class", cls); return p; };
+    /* regiões maiores primeiro (ficam por baixo) para que as menores continuem clicáveis */
+    it.regions.filter(r => r.path).slice().sort((a, b) => (b.area || 0) - (a.area || 0)).forEach(r => {
+      const sel = st.region === r.id;
+      if (r.linha) svg.append(mkp(r.path, "linevis" + (sel ? " selected" : "")));
+      const p = mkp(r.path, "hotspot" + (r.linha ? " line" : "") + (sel ? " selected" : ""));
       p.setAttribute("tabindex", "0"); p.setAttribute("role", "button"); p.setAttribute("aria-label", r.label);
       p.addEventListener("click", () => pick(n, r.id));
       p.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(n, r.id); } });
       svg.append(p);
     });
     if (it.src) stage.append(svg);
+    /* referência sem marcação, para comparação lado a lado */
+    const refStage = it.compare && it.src ? h("div", { class: "stage", style: "aspect-ratio:" + it.viewBox.split(" ").slice(2).join("/") }, h("img", { src: it.src, alt: "Radiografia de referência, sem marcações", draggable: "false" })) : null;
 
     const reg = it.regions.find(r => r.id === st.region);
     const nSeen = seen(n).length, nTot = total(n), done = isDone(n);
@@ -127,11 +132,18 @@
       h("div", { class: "small muted", style: "margin-bottom:14px" }, nSeen + " de " + nTot + " regiões exploradas · mínimo para liberar a próxima etapa: " + need(n)),
       done ? h("div", { class: "banner" }, h("span", {}, n < 3 ? "✓ Etapa concluída! A próxima etapa está liberada." : ""), h("button", { class: "btn", onclick: () => go("etapa" + (n + 1)) }, "Ir para a Etapa " + (n + 1) + "  →")) : null,
       it.nota ? h("div", { class: "notice", style: "margin:12px 0" }, it.nota) : null,
-      it.real || !it.src ? null : h("div", { class: "notice", style: "margin:12px 0" }, "Ilustração esquemática criada para fins didáticos. Não é uma radiografia clínica real nem representa um caso de paciente."),
+      it.real || !it.src ? (it.compare ? h("div", { class: "notice", style: "margin:12px 0" }, "Radiografia desidentificada, usada com autorização institucional para fins educacionais. As marcações foram feitas manualmente pela pesquisadora, sem reconhecimento automático por inteligência artificial.") : null) : h("div", { class: "notice", style: "margin:12px 0" }, "Ilustração esquemática criada para fins didáticos. Não é uma radiografia clínica real nem representa um caso de paciente."),
       items.length > 1 ? h("div", { class: "pill-row" }, items.map((x, i) =>
         h("button", { class: i === st.item ? "active" : "", onclick: () => { ls[n] = { item: i, region: null }; D.log("lab_image", { stage: n, image: x.id }); renderStage(n); } }, x.title))) : null,
       h("div", { class: "lab-layout" },
-        h("div", { class: "card" }, h("div", { class: "xray" }, stage), h("div", { class: "xray-caption" }, it.caption)),
+        h("div", { class: "card" },
+          refStage ? [
+            h("div", { class: "cmp" },
+              h("figure", {}, h("div", { class: "xray" }, refStage), h("figcaption", {}, h("b", {}, "Referência"), " · sem marcação")),
+              h("figure", {}, h("div", { class: "xray" }, stage), h("figcaption", {}, reg ? [h("b", {}, reg.label), " · destacada"] : "Clique em uma estrutura para ver onde ela está"))),
+            h("label", { class: "cmp-opt" }, h("input", { type: "checkbox", checked: !!st.all, onchange: e => { ls[n].all = e.target.checked; renderStage(n); } }), " Mostrar o contorno de todas as áreas clicáveis")
+          ] : h("div", { class: "xray" }, stage),
+          h("div", { class: "xray-caption" }, it.caption)),
         h("div", { class: "card" }, h("h3", {}, "Regiões", devBadge(it.status === "demo" ? "proposta" : "")),
           h("div", { class: "structure-list" }, it.regions.map((r, i) => {
             const ok = seen(n).includes(it.id + ":" + r.id);

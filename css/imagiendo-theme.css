@@ -181,3 +181,17 @@ body code{background:rgba(255,255,255,.06);padding:1px 6px;border-radius:6px;col
 /* ---------- topo em telas pequenas ---------- */
 .profile .btn{white-space:nowrap}
 @media(max-width:560px){#who{display:none}.crumb{font-size:12px}.profile{gap:8px}.topbar .btn.small-btn{padding:8px 14px}}
+
+/* ---- radiografia real (Etapa 1): comparação e contornos vetorizados ---- */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cmp figure{margin:0}.cmp figcaption{font-size:12px;color:var(--text-mute);margin-top:6px;text-align:center}.cmp figcaption b{color:var(--text)}
+.cmp .xray{padding:6px;min-height:0}.cmp .xray .stage{max-width:none}
+.cmp-opt{display:block;margin-top:10px;font-size:13px;color:var(--text-soft);cursor:pointer}
+svg.ov.real .hotspot{fill:transparent;stroke:transparent;stroke-dasharray:none;vector-effect:non-scaling-stroke;stroke-width:2px;cursor:pointer}
+svg.ov.real .hotspot:hover{fill:rgba(183,255,0,.14)}
+svg.ov.real .hotspot.selected{fill:rgba(183,255,0,.30);stroke:#b7ff00;stroke-width:2.5px}
+svg.ov.real.all .hotspot{stroke:rgba(183,255,0,.75);stroke-dasharray:5 4}
+svg.ov.real .hotspot.line{fill:none!important;stroke:transparent!important;stroke-width:16px;pointer-events:stroke}
+svg.ov.real .linevis{fill:none;stroke:transparent;stroke-width:3px;vector-effect:non-scaling-stroke;pointer-events:none;stroke-linecap:round;stroke-linejoin:round}
+svg.ov.real .linevis.selected{stroke:#b7ff00;stroke-width:3.5px}
+svg.ov.real.all .linevis{stroke:rgba(183,255,0,.8)}
+@media(max-width:700px){.cmp{grid-template-columns:1fr}}

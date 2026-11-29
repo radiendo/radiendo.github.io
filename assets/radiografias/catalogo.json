@@ -2,6 +2,13 @@
  "versao": 1,
  "radiografias": [
   {
+   "id": "anterior-superior-normal",
+   "arquivo": "assets/radiografias/anterior-superior-normal.jpg",
+   "titulo": "Região anterior superior (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 14 estruturas identificadas"
+  },
+  {
    "id": "abscesso-periapical-cronico",
    "arquivo": "assets/radiografias/abscesso-periapical-cronico.jpg",
    "titulo": "Abscesso periapical crônico",

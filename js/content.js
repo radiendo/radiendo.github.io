@@ -62,22 +62,24 @@
             text: "Continuação radiolúcida da câmara pulpar pela raiz, que se afila em direção ao ápice. Acompanhá-lo até o ápice faz parte da avaliação; variações como canais adicionais ou curvaturas nem sempre aparecem em uma única incidência." }
         ] },
 
-      { id: "ant_sup", stage: 1, title: "Região anterior superior", real: false, status: "demo",
-        src: null, viewBox: "0 0 520 390",
-        caption: "Periapical de incisivos e caninos superiores (imagem em preparação)",
-        regions: [
-          { id: "ldp", label: "Lâmina dura e ligamento periodontal", path: null,
-            text: "A lâmina dura é a linha radiopaca do alvéolo e o espaço do ligamento periodontal é a linha radiolúcida fina entre ela e a raiz. Compare a continuidade e a largura ao longo de toda a raiz." },
-          { id: "crista", label: "Crista óssea alveolar", path: null,
-            text: "Margem coronal do osso alveolar, normalmente 1 a 2 mm apical à junção amelocementária, contínua com a lâmina dura." },
-          { id: "fossa", label: "Fossa nasal", path: null,
-            text: "Área radiolúcida escura acima dos ápices dos incisivos, limitada inferiormente pelo assoalho da cavidade nasal. Pode se sobrepor à região periapical e simular uma lesão." },
-          { id: "septo", label: "Septo nasal", path: null,
-            text: "Faixa radiopaca vertical na linha média, dividindo as fossas nasais." },
-          { id: "ena", label: "Espinha nasal anterior", path: null,
-            text: "Pequena projeção radiopaca em forma de V na base do septo, na linha média, acima dos incisivos centrais." },
-          { id: "forame", label: "Forame incisivo", path: null,
-            text: "Área radiolúcida arredondada ou oval entre os incisivos centrais, apical às raízes. Pode ser confundido com lesão periapical; mudar a angulação do feixe desloca sua posição em relação aos ápices, o que não ocorre com uma lesão verdadeira." }
+      { id: "ant_sup", stage: 1, title: "Região anterior superior", real: true, status: "demo", compare: true,
+        src: "assets/radiografias/anterior-superior-normal.jpg", viewBox: "0 0 1117 1408",
+        caption: "Periapical da região anterior da maxila · radiografia desidentificada",
+        regions: [ /* contornos em js/geometria-real.js; textos reaproveitados da ilustração esquemática (from) */
+          { id: "bone", label: "Osso alveolar (trabeculado)", real: true, from: "bone" },
+          { id: "dentin", label: "Dentina", real: true, from: "dentin" },
+          { id: "fossa", label: "Fossas nasais", real: true, text: "Área radiolúcida escura acima dos ápices dos incisivos, limitada inferiormente pelo assoalho da cavidade nasal. Pode se sobrepor à região periapical e simular uma lesão." },
+          { id: "enamel", label: "Esmalte", real: true, from: "enamel" },
+          { id: "peri", label: "Região periapical", real: true, from: "peri" },
+          { id: "chamber", label: "Câmara pulpar", real: true, from: "chamber" },
+          { id: "canal", label: "Canal radicular", real: true, from: "canal" },
+          { id: "crista", label: "Crista óssea alveolar", real: true, text: "Margem coronal do osso alveolar, normalmente 1 a 2 mm apical à junção amelocementária, contínua com a lâmina dura." },
+          { id: "ena", label: "Espinha nasal anterior", real: true, text: "Pequena projeção radiopaca em forma de V na base do septo, na linha média, acima dos incisivos centrais." },
+          { id: "forame", label: "Forame incisivo", real: true, text: "Área radiolúcida arredondada ou oval entre os incisivos centrais, apical às raízes. Pode ser confundido com lesão periapical; mudar a angulação do feixe desloca sua posição em relação aos ápices, o que não ocorre com uma lesão verdadeira." },
+          { id: "ld", label: "Lâmina dura", real: true, from: "ld" },
+          { id: "pdl", label: "Espaço do ligamento periodontal", real: true, from: "pdl" },
+          { id: "ldp", label: "Lâmina dura e ligamento periodontal", real: true, text: "A lâmina dura é a linha radiopaca do alvéolo e o espaço do ligamento periodontal é a linha radiolúcida fina entre ela e a raiz. Compare a continuidade e a largura ao longo de toda a raiz." },
+          { id: "septo", label: "Septo nasal", real: true, text: "Faixa radiopaca vertical na linha média, dividindo as fossas nasais." }
         ] },
 
       { id: "post_sup", stage: 1, title: "Pré-molares e molares superiores", real: false, status: "demo",
@@ -262,4 +264,18 @@
       ]
     }
   };
+
+  /* Liga as regiões da radiografia real aos contornos vetorizados e aos textos já existentes */
+  (function () {
+    const C = window.RADIENDO_CONTENT, GR = window.RADIENDO_GEO_REAL || {};
+    const norm = C.lab.find(l => l.id === "normal");
+    C.lab.forEach(it => {
+      const g = GR[it.id === "ant_sup" ? "anterior-superior-normal" : it.id];
+      if (!g) return;
+      it.regions.forEach(r => {
+        const s = g.regioes[r.id]; if (s) { r.path = s.d; r.linha = s.linha; r.area = s.area; }
+        if (!r.text && r.from) { const o = norm.regions.find(x => x.id === r.from); if (o) r.text = o.text; }
+      });
+    });
+  })();
 })();
