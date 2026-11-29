@@ -118,20 +118,20 @@
             text: "Região de trabeculado mais frouxo e menor densidade abaixo da linha milo-hióidea, que pode parecer uma rarefação." }
         ] },
 
-      { id: "carie", stage: 2, title: "Cárie profunda", real: false, status: "demo",
-        src: "assets/dente-carie.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: cárie profunda próxima à câmara pulpar",
+      { id: "carie", stage: 2, title: "Cárie profunda", real: true, compare: true, geo: "carie-profunda", status: "demo",
+        src: "assets/radiografias/carie-profunda.jpg", viewBox: "0 0 834 685",
+        caption: "Radiografia periapical: cárie profunda próxima à câmara pulpar · desidentificada",
         diagnoses: ["pis", "pia"],
         regions: [
           { id: "carie", label: "Área radiolúcida na coroa (cárie)", path: G.CARIE,
             text: "A desmineralização da dentina aparece como área radiolúcida na coroa. Quanto mais próxima da câmara pulpar, maior a chance de comprometimento pulpar. A radiografia costuma subestimar a profundidade real da lesão, por isso deve ser associada ao exame clínico." },
-          { id: "chamber", label: "Câmara pulpar (proximidade)", path: G.CH,
+          { id: "chamber", label: "Câmara pulpar e canais (proximidade)", path: G.CH,
             text: "Observe a distância entre o fundo da lesão e a câmara pulpar. A proximidade ou a exposição pulpar é um dado importante para o raciocínio diagnóstico." }
         ] },
 
-      { id: "restauracao", stage: 2, title: "Restauração extensa", real: false, status: "demo",
-        src: "assets/dente-restauracao.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: restauração extensa próxima à câmara pulpar",
+      { id: "restauracao", stage: 2, title: "Restauração extensa", real: true, compare: true, geo: "restauracao-extensa", status: "demo",
+        src: "assets/radiografias/restauracao-extensa.jpg", viewBox: "0 0 834 685",
+        caption: "Radiografia periapical: restauração extensa próxima à câmara pulpar · desidentificada",
         diagnoses: ["pis"],
         regions: [
           { id: "rest", label: "Material restaurador (radiopaco)", path: G.REST,
@@ -151,9 +151,9 @@
             text: "Neste exemplo a lâmina dura continua visível ao redor de toda a raiz. A manutenção da continuidade ajuda a diferenciar o espessamento do ligamento de perdas ósseas mais avançadas." }
         ] },
 
-      { id: "lesao", stage: 2, title: "Radiolucência periapical circunscrita", real: false, status: "demo",
-        src: "assets/dente-lesao.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: radiolucência periapical arredondada e bem delimitada, com perda da lâmina dura apical",
+      { id: "lesao", stage: 2, title: "Radiolucência periapical circunscrita", real: true, compare: true, geo: "radiolucencia-periapical-circunscrita", status: "demo",
+        src: "assets/radiografias/radiolucencia-periapical-circunscrita.jpg", viewBox: "0 0 634 510",
+        caption: "Radiografia periapical: radiolucência periapical arredondada e delimitada · desidentificada",
         diagnoses: ["apc", "pac"],
         regions: [
           { id: "lesao", label: "Área radiolúcida periapical", path: G.LESAO,
@@ -161,40 +161,40 @@
           { id: "ldend", label: "Lâmina dura (interrompida no ápice)", path: G.LDEND,
             text: "Perceba onde a lâmina dura deixa de ser visualizada: na região periapical afetada, a linha radiopaca perde a continuidade." }
         ] },
-      { id: "calcificacao", stage: 2, title: "Calcificação pulpar", real: false, status: "demo",
-        src: "assets/dente-calcificacao.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: obliteração da câmara e do canal, restando fino traço apical",
+      { id: "calcificacao", stage: 2, title: "Calcificação pulpar", real: true, compare: true, geo: "calcificacao-pulpar", status: "demo",
+        src: "assets/radiografias/calcificacao-pulpar.jpg", viewBox: "0 0 621 754",
+        caption: "Radiografia periapical: canal estreitado por calcificação · desidentificada",
         nota: "Achado fora do fluxograma da Etapa 3: serve para reconhecer a variação, não para diagnosticar.",
         regions: [
           { id: "calc", label: "Câmara e canal obliterados", path: G.CALC,
             text: "Redução parcial ou total da luz da câmara e do canal por deposição de tecido mineralizado. A câmara deixa de ser visível e o canal fica fino ou invisível. Pode ocorrer com a idade, após trauma ou irritação crônica e, isoladamente, não indica doença pulpar nem define diagnóstico." }
         ] },
-      { id: "reabsint", stage: 2, title: "Reabsorção interna", real: false, status: "demo",
-        src: "assets/dente-reabsint.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: ampliação arredondada, em balão, do canal radicular",
+      { id: "reabsint", stage: 2, title: "Reabsorção interna", real: true, compare: true, geo: "reabsorcao-interna", status: "demo",
+        src: "assets/radiografias/reabsorcao-interna.jpg", viewBox: "0 0 687 837",
+        caption: "Radiografia periapical: ampliação do canal por reabsorção interna · desidentificada",
         nota: "Achado fora do fluxograma da Etapa 3: reconhecer e diferenciar da reabsorção externa.",
         regions: [
           { id: "rint", label: "Ampliação do canal em forma de balão", path: G.RINT,
             text: "Área radiolúcida arredondada ou oval contínua com o canal, que o amplia de forma simétrica. A imagem permanece centrada no canal quando a angulação do feixe muda, o que a diferencia da reabsorção externa." }
         ] },
-      { id: "reabsext", stage: 2, title: "Reabsorção externa", real: false, status: "demo",
-        src: "assets/dente-reabsext.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: perda do contorno radicular na região apical e lateral",
+      { id: "reabsext", stage: 2, title: "Reabsorção externa", real: true, compare: true, geo: "reabsorcao-externa", status: "demo",
+        src: "assets/radiografias/reabsorcao-externa.jpg", viewBox: "0 0 385 502",
+        caption: "Radiografia periapical: reabsorção radicular externa · desidentificada",
         nota: "Achado fora do fluxograma da Etapa 3: reconhecer e diferenciar da reabsorção interna.",
         regions: [
           { id: "rext", label: "Perda do contorno radicular", path: G.REXT,
             text: "Perda de substância na superfície externa da raiz, com contorno irregular ou ‘em mordida’, que pode atingir a região apical ou lateral. O canal costuma manter seu trajeto. A imagem se desloca em relação ao canal quando a angulação muda." }
         ] },
-      { id: "difusa", stage: 2, title: "Radiolucência periapical difusa", real: false, status: "demo",
-        src: "assets/dente-difusa.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: área radiolúcida periapical de limites mal definidos", diagnoses: ["aaa", "paa"],
+      { id: "difusa", stage: 2, title: "Radiolucência periapical difusa", real: true, compare: true, geo: "radiolucencia-periapical-difusa", status: "demo",
+        src: "assets/radiografias/radiolucencia-periapical-difusa.jpg", viewBox: "0 0 687 830",
+        caption: "Radiografia periapical: radiolucência periapical de limites imprecisos · desidentificada", diagnoses: ["aaa", "paa"],
         regions: [
           { id: "dif", label: "Radiolucência de limites imprecisos", path: G.DIFUSA,
             text: "Área escura periapical sem limite nítido, que se funde gradualmente ao osso vizinho. Em quadros agudos a radiografia pode estar normal ou com leve espessamento do ligamento, pois a perda mineral ainda é insuficiente para aparecer. A ausência de imagem não exclui doença periapical." }
         ] },
-      { id: "fratura", stage: 2, title: "Fratura radicular", real: false, status: "demo",
-        src: "assets/dente-fratura.svg", viewBox: "0 0 520 390",
-        caption: "Ilustração esquemática: linha radiolúcida oblíqua atravessando a raiz",
+      { id: "fratura", stage: 2, title: "Fratura radicular", real: true, compare: true, geo: "fratura-radicular", status: "demo",
+        src: "assets/radiografias/fratura-radicular.jpg", viewBox: "0 0 896 1200",
+        caption: "Radiografia periapical: linha de fratura radicular horizontal · desidentificada",
         nota: "Achado fora do fluxograma da Etapa 3 (escopo a confirmar com os especialistas).",
         regions: [
           { id: "frat", label: "Linha de fratura", path: G.FRATURA,

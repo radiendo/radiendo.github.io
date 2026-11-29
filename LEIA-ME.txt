@@ -128,3 +128,12 @@ Etapa 1 > "Pré-molares inferiores": radiografia real (3 estruturas) com referê
 
 --- v6.6 ---
 Etapa 1 completa com radiografias reais: as 5 abas (dente e tecidos de suporte, posteriores superiores, anterior inferior, pré-molares inferiores, molares inferiores). Faixas com data/hora/numeração do dente cortadas das imagens.
+
+=== v6.7 · Etapa 2 (Alterações) com radiografias reais ===
+8 das 9 abas agora usam radiografia clicável + referência sem marcação:
+Cárie profunda, Restauração extensa, Radiolucência periapical circunscrita, Calcificação pulpar,
+Reabsorção interna, Reabsorção externa, Radiolucência periapical difusa, Fratura radicular.
+"Espessamento do ligamento periodontal" ainda usa a ilustração (falta radiografia).
+Interpretações: calcificação e linhas da lâmina dura (lesão circunscrita) = linhas; "câmara pulpar e canais" = contorno verde único.
+Textos de data/hora/numeração dos dentes foram cortados das imagens. Não envie ao GitHub os PNGs marcados nem os .tif.
+Substituídos: abscesso-periapical-cronico.jpg, reabsorcao-interna.jpg, calcificacao-conduto.jpg (versões antigas).

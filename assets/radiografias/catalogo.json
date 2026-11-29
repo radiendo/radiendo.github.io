@@ -37,25 +37,60 @@
    "descricao": "Periapical normal · 5 estruturas identificadas"
   },
   {
-   "id": "abscesso-periapical-cronico",
-   "arquivo": "assets/radiografias/abscesso-periapical-cronico.jpg",
-   "titulo": "Abscesso periapical crônico",
+   "id": "radiolucencia-periapical-difusa",
+   "arquivo": "assets/radiografias/radiolucencia-periapical-difusa.jpg",
+   "titulo": "Radiolucência periapical difusa",
    "etapa": 2,
-   "descricao": "Radiografia periapical · alteração periapical"
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "calcificacao-pulpar",
+   "arquivo": "assets/radiografias/calcificacao-pulpar.jpg",
+   "titulo": "Calcificação pulpar",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "carie-profunda",
+   "arquivo": "assets/radiografias/carie-profunda.jpg",
+   "titulo": "Cárie profunda",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 2 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "fratura-radicular",
+   "arquivo": "assets/radiografias/fratura-radicular.jpg",
+   "titulo": "Fratura radicular",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "radiolucencia-periapical-circunscrita",
+   "arquivo": "assets/radiografias/radiolucencia-periapical-circunscrita.jpg",
+   "titulo": "Radiolucência periapical circunscrita",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 2 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "reabsorcao-externa",
+   "arquivo": "assets/radiografias/reabsorcao-externa.jpg",
+   "titulo": "Reabsorção externa",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
   },
   {
    "id": "reabsorcao-interna",
    "arquivo": "assets/radiografias/reabsorcao-interna.jpg",
-   "titulo": "Reabsorção radicular interna",
+   "titulo": "Reabsorção interna",
    "etapa": 2,
-   "descricao": "Radiografia periapical · reabsorção"
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
   },
   {
-   "id": "calcificacao-conduto",
-   "arquivo": "assets/radiografias/calcificacao-conduto.jpg",
-   "titulo": "Calcificação do conduto radicular",
+   "id": "restauracao-extensa",
+   "arquivo": "assets/radiografias/restauracao-extensa.jpg",
+   "titulo": "Restauração extensa",
    "etapa": 2,
-   "descricao": "Radiografia periapical · calcificação"
+   "descricao": "Periapical · alteração · 2 estrutura(s) identificada(s)"
   }
  ]
 }
