@@ -23,6 +23,13 @@
    "descricao": "Periapical normal · 3 estruturas identificadas"
   },
   {
+   "id": "pre-molares-inferiores",
+   "arquivo": "assets/radiografias/pre-molares-inferiores.jpg",
+   "titulo": "Pré-molares inferiores (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 3 estruturas identificadas"
+  },
+  {
    "id": "abscesso-periapical-cronico",
    "arquivo": "assets/radiografias/abscesso-periapical-cronico.jpg",
    "titulo": "Abscesso periapical crônico",

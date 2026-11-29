@@ -90,9 +90,9 @@
             text: "Radiopacidade em anel ou massa ao redor dos forames linguais, formada pelas inserções musculares na face lingual da sínfise." }
         ] },
 
-      { id: "pm_inf", stage: 1, title: "Pré-molares inferiores", real: false, status: "demo",
-        src: null, viewBox: "0 0 520 390",
-        caption: "Periapical de pré-molares inferiores (imagem em preparação)",
+      { id: "pm_inf", stage: 1, title: "Pré-molares inferiores", real: true, status: "demo", compare: true, geo: "pre-molares-inferiores",
+        src: "assets/radiografias/pre-molares-inferiores.jpg", viewBox: "0 0 1200 896",
+        caption: "Radiografia periapical da região posterior da mandíbula (pré-molares) · desidentificada",
         regions: [
           { id: "ldp", label: "Lâmina dura e ligamento periodontal", path: null,
             text: "Verifique a continuidade da lâmina dura e a uniformidade do espaço periodontal em cada raiz." },
