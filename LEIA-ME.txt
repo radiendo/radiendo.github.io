@@ -125,3 +125,6 @@ Etapa 1 > "Região anterior inferior": radiografia real (3 estruturas) com refer
 
 --- v6.5 ---
 Etapa 1 > "Pré-molares inferiores": radiografia real (3 estruturas) com referência sem marcação. Imagem melhorada em qualidade por IA, conforme informado pela pesquisadora (registrar na metodologia).
+
+--- v6.6 ---
+Etapa 1 completa com radiografias reais: as 5 abas (dente e tecidos de suporte, posteriores superiores, anterior inferior, pré-molares inferiores, molares inferiores). Faixas com data/hora/numeração do dente cortadas das imagens.

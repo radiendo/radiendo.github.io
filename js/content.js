@@ -102,9 +102,9 @@
             text: "Faixa radiolúcida estreita, delimitada por duas linhas radiopacas, que segue abaixo dos ápices. Nem sempre é visível neste recorte." }
         ] },
 
-      { id: "mol_inf", stage: 1, title: "Molares inferiores", real: false, status: "demo",
-        src: null, viewBox: "0 0 520 390",
-        caption: "Periapical de molares inferiores (imagem em preparação)",
+      { id: "mol_inf", stage: 1, title: "Molares inferiores", real: true, status: "demo", compare: true, geo: "molares-inferiores",
+        src: "assets/radiografias/molares-inferiores.jpg", viewBox: "0 0 666 508",
+        caption: "Radiografia periapical da região posterior da mandíbula (molares) · desidentificada",
         regions: [
           { id: "ldp", label: "Lâmina dura e ligamento periodontal", path: null,
             text: "Acompanhe as raízes mesial e distal e a região de furca, comparando a continuidade e a largura do ligamento." },
