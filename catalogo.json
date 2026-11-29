@@ -1,0 +1,96 @@
+{
+ "versao": 1,
+ "radiografias": [
+  {
+   "id": "anterior-superior-normal",
+   "arquivo": "assets/radiografias/anterior-superior-normal.jpg",
+   "titulo": "Região anterior superior (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 14 estruturas identificadas"
+  },
+  {
+   "id": "posterior-superior",
+   "arquivo": "assets/radiografias/posterior-superior.jpg",
+   "titulo": "Região posterior superior (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 5 estruturas identificadas"
+  },
+  {
+   "id": "anterior-inferior",
+   "arquivo": "assets/radiografias/anterior-inferior.jpg",
+   "titulo": "Região anterior inferior (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 3 estruturas identificadas"
+  },
+  {
+   "id": "pre-molares-inferiores",
+   "arquivo": "assets/radiografias/pre-molares-inferiores.jpg",
+   "titulo": "Pré-molares inferiores (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 3 estruturas identificadas"
+  },
+  {
+   "id": "molares-inferiores",
+   "arquivo": "assets/radiografias/molares-inferiores.jpg",
+   "titulo": "Molares inferiores (normalidade)",
+   "etapa": 1,
+   "descricao": "Periapical normal · 5 estruturas identificadas"
+  },
+  {
+   "id": "radiolucencia-periapical-difusa",
+   "arquivo": "assets/radiografias/radiolucencia-periapical-difusa.jpg",
+   "titulo": "Radiolucência periapical difusa",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "calcificacao-pulpar",
+   "arquivo": "assets/radiografias/calcificacao-pulpar.jpg",
+   "titulo": "Calcificação pulpar",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "carie-profunda",
+   "arquivo": "assets/radiografias/carie-profunda.jpg",
+   "titulo": "Cárie profunda",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 2 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "fratura-radicular",
+   "arquivo": "assets/radiografias/fratura-radicular.jpg",
+   "titulo": "Fratura radicular",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "radiolucencia-periapical-circunscrita",
+   "arquivo": "assets/radiografias/radiolucencia-periapical-circunscrita.jpg",
+   "titulo": "Radiolucência periapical circunscrita",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 2 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "reabsorcao-externa",
+   "arquivo": "assets/radiografias/reabsorcao-externa.jpg",
+   "titulo": "Reabsorção externa",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "reabsorcao-interna",
+   "arquivo": "assets/radiografias/reabsorcao-interna.jpg",
+   "titulo": "Reabsorção interna",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 1 estrutura(s) identificada(s)"
+  },
+  {
+   "id": "restauracao-extensa",
+   "arquivo": "assets/radiografias/restauracao-extensa.jpg",
+   "titulo": "Restauração extensa",
+   "etapa": 2,
+   "descricao": "Periapical · alteração · 2 estrutura(s) identificada(s)"
+  }
+ ]
+}
